@@ -7,13 +7,11 @@ entries plus fish's normal history.
 
 ## Install
 
-```fish
-fisher install ~/src/fish-dir-history
-```
+With [Fisher](https://github.com/jorgebucaran/fisher):
 
-(or wherever this repo lives — it's installed from a local path, not a remote
-package, so `fisher update` re-copies from that path rather than pulling from
-the network).
+```fish
+fisher install zacaj/fish-dir-history
+```
 
 ## How it works
 
@@ -82,3 +80,7 @@ set -U dir_history_hotkey \es
   single-session use.
 - An alias body is a single command string passed through `eval`; it's not
   meant for multi-stage pipelines.
+
+## License
+
+[MIT](LICENSE)
